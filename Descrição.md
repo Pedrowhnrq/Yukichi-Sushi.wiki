@@ -1,3 +1,3 @@
 Yukichi Sushi é um restaurante tradicional da culinária japonesa, com uma grande variedade de pratos no rodízio, temos também pratos à la carte e drinks. Fazemos reservas e contamos com um ótimo serviço de entrega. Estamos abertos de segunda à sexta das 13h às 23h e aos sábados das 14h às 22h.
 
-Nosso nome, Yukichi Sushi, faz referência não apenas à culinária tradicional que oferecemos, mas à cultura japonesa em que nos enraizamos. Yukishi nos ajuda a lembrar nossos clientes de "kichi", presente em templos como lembretes de boa sorte e felicidade.
+Nosso nome, Yukichi Sushi, faz referência não apenas à culinária tradicional que oferecemos, mas à cultura japonesa em que nos enraizamos. Yukichi nos ajuda a lembrar nossos clientes de "kichi", presente em templos como lembretes de boa sorte e felicidade.
