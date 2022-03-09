@@ -1,1 +1,1 @@
-(descrição relevante ao contexto de négocio do projeto)
+Yukichi Sushi é um restaurante tradicional da culinária japonesa, com uma grande variedade de pratos no rodízio, temos também pratos à la carte e drinks. Fazemos reservas e contamos com um ótimo serviço de entrega. Estamos abertos de segunda à sexta das 13h às 23h e aos sábados das 14h às 22h.
