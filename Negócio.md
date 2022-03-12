@@ -1,6 +1,24 @@
 # Seção 1: Lista de Atividades de Negócio
 
-_(participação e atividades por parte de cada elemento, i.e. O que o cliente faz no processo, o que o gerente faz, etc.)_
+### Cliente
+* Faz o cadastro (telefone, endereço).
+* Solicita pedido.
+* Cancela pedido.
+* Solicita reserva.
+* Cancela reserva.
+* Faz o pagamento.
+* Consulta dados do pedido/reserva.
+
+### Gerente
+* Confirma solicitações de pedidos/reservas.
+* Notifica entregadores.
+* Atualiza dados de pedidos/reservas.
+* Consulta dados de pedidos/reservas.
+
+### Entregador
+* Recebe notificação do gerente.
+* Atualiza lista de pedidos.
+* Consulta dados da entrega.
 
 # Seção 2: Fluxograma das Atividades de Negócio
 
