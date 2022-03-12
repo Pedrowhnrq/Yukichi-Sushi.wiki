@@ -7,11 +7,14 @@
 * Solicita reserva.
 * Cancela reserva.
 * Faz o pagamento.
+* Pede reembolso.
 * Consulta dados do pedido/reserva.
 
 ### Gerente
 * Confirma solicitações de pedidos/reservas.
 * Notifica entregadores.
+* Gerencia elementos financeiros.
+* Gerencia posições de emprego de entregadores.
 * Atualiza dados de pedidos/reservas.
 * Consulta dados de pedidos/reservas.
 
