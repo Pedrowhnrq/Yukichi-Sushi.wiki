@@ -15,6 +15,7 @@
 * Notifica entregadores.
 * Gerencia elementos financeiros.
 * Gerencia posições de emprego de entregadores.
+   * Contrata entregador.
 * Atualiza dados de pedidos/reservas.
 * Consulta dados de pedidos/reservas.
 
