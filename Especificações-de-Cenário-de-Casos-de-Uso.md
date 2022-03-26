@@ -18,5 +18,5 @@ Cancelar Pedido
 | Sumário | Realização ou cancelamento de um pedido pelo cliente |
 | Complexidade | Baixa |
 | Pré-condições | Cadastro do cliente |
-| Pós-condições | Realizar Pedido -> Informações do pedido são armazenadas, cliente recebe notificação;  Cancelar Pedido -> Informações do pedido são canceladas, cliente recebe notificação. | 
+| Pós-condições | Realizar Pedido -> Informações do pedido são armazenadas, cliente recebe notificação;     Cancelar Pedido -> Informações do pedido são canceladas, cliente recebe notificação. | 
 
