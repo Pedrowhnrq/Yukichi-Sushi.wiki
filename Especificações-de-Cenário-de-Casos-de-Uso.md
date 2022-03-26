@@ -7,3 +7,17 @@ Realizar Pedido
 Cancelar Pedido
 ![158042330-a048dd02-1070-45cf-9a03-d69332a0bee8](https://user-images.githubusercontent.com/80700607/160260385-31d477d4-65a0-499a-84cc-6a90edd50404.png)
 
+***
+
+
+## Realizar/Cancelar Pedido
+|         | Realizar/Cancelar Pedido |
+| --- | --- |
+| Identificador | UC01 |
+| Atores | Cliente (Principal), Gerente (Secundário) |
+| Sumário | Realização ou cancelamento de um pedido pelo cliente |
+| Complexidade | Baixa |
+| Pré-condições | Cadastro do cliente |
+| Pós-condições | Realizar Pedido -> Informações do pedido são armazenadas, cliente recebe notificação;  
+Cancelar Pedido -> Informações do pedido são canceladas, cliente recebe notificação. | 
+
