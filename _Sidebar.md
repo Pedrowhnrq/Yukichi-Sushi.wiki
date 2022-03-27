@@ -9,7 +9,7 @@
 
 ### Especificações
 
-* [Especificações de Cenário de Caso de Uso][espec]
+* [Especificação de Cenário de Caso de Uso 01 - Realizar/Cancelar Pedido][espec01]
 
 
 [home]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki
@@ -17,4 +17,4 @@
 [team]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Equipe
 [negoc]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Negócio
 [diagram]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Diagrama-de-Casos-de-Uso
-[espec]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Especificações-de-Cenário-de-Casos-de-Uso
+[espec01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Especificalçao01-Realizar-Cancelar-Pedido
