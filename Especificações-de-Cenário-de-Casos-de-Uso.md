@@ -25,7 +25,6 @@ Cancelar Pedido
 ***
 
 ### Fluxo principal
-|          Fluxo Principal         |
 | Ações do Ator | Ações do Sistema |
 | 1. Cliente acessa menu de cardápios | 2. Sistema exibe cardápio com pratos e preços |
 | 3. Cliente adiciona pratos e quantidades à sua lista<br/>ou cancela pedido existente | 4. Sistema exibe lista e calcula preço ou cancela pedido |
