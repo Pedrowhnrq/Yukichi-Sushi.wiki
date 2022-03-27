@@ -5,7 +5,12 @@
 * [Equipe][team]
 * [Negócio][negoc]
 * [Diagrama de Casos de Uso][diagram]
+
+
+### Especificações
+
 * [Especificações de Cenário de Caso de Uso][espec]
+
 
 [home]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki
 [desc]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Descrição
