@@ -17,4 +17,4 @@
 [team]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Equipe
 [negoc]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Negócio
 [diagram]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Diagrama-de-Casos-de-Uso
-[espec01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Especificalçao01-Realizar-Cancelar-Pedido
+[espec01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Especificaçao01-Realizar-Cancelar-Pedido
