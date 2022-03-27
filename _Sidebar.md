@@ -9,7 +9,7 @@
 
 ### Especificações
 
-* [Especificação de Cenário de Caso de Uso 01 - Realizar/Cancelar Pedido][espec01]
+* [Especificação UC01 - Realizar/Cancelar Pedido][espec01]
 
 
 [home]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki
