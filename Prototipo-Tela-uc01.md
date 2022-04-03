@@ -12,7 +12,7 @@ file:///C:/Users/pepeh/OneDrive/Pictures/Yuki%20menu.PNG
 O cliente escolhe os itens e quantidades, e confere pedidos em andamento.
 ***
 
-1[image]file:///C:/Users/pepeh/OneDrive/Pictures/Yuki%20pedido.PNG
+![image]file:///C:/Users/pepeh/OneDrive/Pictures/Yuki%20pedido.PNG
 
 ***
 
