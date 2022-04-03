@@ -20,9 +20,6 @@
 [desc]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Descrição
 [team]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Equipe
 [negoc]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Negócio
-
 [diagram]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Diagrama-de-Casos-de-Uso
-
 [espec01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Especificaçao01-Realizar-Cancelar-Pedido
-
-[prot01:]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Prototipo-Tela-uc01
+[prot01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Prototipo-Tela-uc01
