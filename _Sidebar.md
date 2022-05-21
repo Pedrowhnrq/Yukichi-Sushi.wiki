@@ -4,9 +4,11 @@
 * [Descrição][desc]
 * [Equipe][team]
 * [Negócio][negoc]
+
+### Diagramas
+
 * [Diagrama de Casos de Uso][diagram]
 * [Diagrama de Classes][diagram_class]
-
 
 
 ### Especificações
