@@ -5,6 +5,8 @@
 * [Equipe][team]
 * [Negócio][negoc]
 * [Diagrama de Casos de Uso][diagram]
+* [Diagrama de Classes][diagram_class]
+
 
 
 ### Especificações
@@ -21,5 +23,6 @@
 [team]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Equipe
 [negoc]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Negócio
 [diagram]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Diagrama-de-Casos-de-Uso
+[diagram_class]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Diagrama-de-Classe-de-Dominio
 [espec01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Especificaçao01-Realizar-Cancelar-Pedido
 [prot01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Prototipo-Tela-uc01
