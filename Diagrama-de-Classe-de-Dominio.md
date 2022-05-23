@@ -9,6 +9,7 @@
 
 # Pessoa
 A classe Pessoa é a classe mãe de todos os atores do sistema.
+
 ![image](https://user-images.githubusercontent.com/80700607/169723118-654acc11-dfc5-4554-b90a-7af760335058.png)
 
 # Gerente
