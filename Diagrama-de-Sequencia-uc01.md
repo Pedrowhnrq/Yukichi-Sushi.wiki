@@ -1,6 +1,6 @@
 ### Pedro H Garcia
 
-# Realizar/Cancelar Pedido
+## Realizar/Cancelar Pedido
 ***
 Passos:
 * 1 - Cliente acessa aba de pedidos.
