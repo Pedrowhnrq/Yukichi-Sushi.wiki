@@ -10,7 +10,7 @@
 * [Diagrama de Casos de Uso][diagram]
 * [Diagrama de Classes][diagram_class]
 
-## Diagrama de Sequência
+# Diagrama de Sequência
 
 
 ### Especificações
