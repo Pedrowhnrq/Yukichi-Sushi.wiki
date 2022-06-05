@@ -10,7 +10,8 @@
 * [Diagrama de Casos de Uso][diagram]
 * [Diagrama de Classes][diagram_class]
 
-### Diagrama de Sequência
+### Diagramas de Sequência
+* [Diagrama de sequência UC01][seq01]
 
 
 ### Especificações
@@ -28,5 +29,6 @@
 [negoc]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Negócio
 [diagram]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Diagrama-de-Casos-de-Uso
 [diagram_class]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Diagrama-de-Classe-de-Dominio
+[seq01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Diagrama-de-Sequencia-uc01
 [espec01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Especificaçao01-Realizar-Cancelar-Pedido
 [prot01]: https://github.com/Pedrowhnrq/Yukichi-Sushi/wiki/Prototipo-Tela-uc01
