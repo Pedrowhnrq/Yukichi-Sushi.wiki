@@ -12,5 +12,5 @@ Passos:
 
 ### Diagrama de sequência inicial
 
-![Diagrama de sequência básico](https://user-images.githubusercontent.com/80700607/172072255-b92d7056-5cee-4e4f-ad86-083581f426b4.png)
+![Diagrama de sequência básico](https://user-images.githubusercontent.com/80700607/172072381-505f4019-873f-457e-90ed-633838b0d37b.png)
 
