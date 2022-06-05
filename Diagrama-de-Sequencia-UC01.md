@@ -14,3 +14,7 @@ Passos:
 
 ![Diagrama de sequência básico](https://user-images.githubusercontent.com/80700607/172072381-505f4019-873f-457e-90ed-633838b0d37b.png)
 
+***
+
+### Diagrama de sequência completo
+
