@@ -9,3 +9,5 @@ Passos:
 * 4 - Sistema exibe resumo do pedido, valor total e formas de pagamento.
 * 5 - Cliente escolhe forma de pagamento e realiza pagamento.
 * 6 - Sistema confirma pedido, e notifica cliente; pedido é adicionado à pedidos em andamento.
+
+### Diagrama de sequência inicial
