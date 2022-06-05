@@ -11,3 +11,6 @@ Passos:
 * 6 - Sistema confirma pedido, e notifica cliente; pedido é adicionado à pedidos em andamento.
 
 ### Diagrama de sequência inicial
+
+![Diagrama de sequência básico](https://user-images.githubusercontent.com/80700607/172072255-b92d7056-5cee-4e4f-ad86-083581f426b4.png)
+
