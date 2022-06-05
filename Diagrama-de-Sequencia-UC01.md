@@ -19,5 +19,5 @@ Passos:
 ### Diagrama de sequência completo
 
 ![Diagrama de sequência básico UC01](https://user-images.githubusercontent.com/80700607/172075520-02218682-8eeb-4d07-bb35-0db025ddf0b0.png)
-![Diagrama de sequência básico UC01 2](https://user-images.githubusercontent.com/80700607/172075524-c4b16855-2a88-478d-bc45-2e31afa21cf9.png)
+![Diagrama de sequência básico UC01 2](https://user-images.githubusercontent.com/80700607/172075580-afe86e57-b840-40ad-a102-ee3f244f81f3.png)
 
