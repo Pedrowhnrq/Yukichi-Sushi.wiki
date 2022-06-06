@@ -21,3 +21,10 @@ Passos:
 ![Diagrama de sequência básico UC01](https://user-images.githubusercontent.com/80700607/172075520-02218682-8eeb-4d07-bb35-0db025ddf0b0.png)
 ![Diagrama de sequência básico UC01 2](https://user-images.githubusercontent.com/80700607/172075611-c6756b2a-f34e-419e-9507-05ddc3a268f4.png)
 
+***
+
+
+### Diagrama de classes
+
+![Diagrama de classes uc01](https://user-images.githubusercontent.com/80700607/172076991-547672f7-7a60-4e85-8d0a-7d2ff5d2d2af.png)
+
