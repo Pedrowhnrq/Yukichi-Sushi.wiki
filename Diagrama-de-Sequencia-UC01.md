@@ -26,5 +26,5 @@ Passos:
 
 ### Diagrama de classes
 
-![Diagrama de classes uc01](https://user-images.githubusercontent.com/80700607/172076991-547672f7-7a60-4e85-8d0a-7d2ff5d2d2af.png)
+![Classe UML projeto de software](https://user-images.githubusercontent.com/80700607/172077047-73d5b426-4dd8-4de8-a6a1-6ad7cf8a1418.png)
 
