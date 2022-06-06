@@ -1,4 +1,4 @@
-### Pedro H Garcia
+### Pedro Henrique Garcia
 
 ## Realizar Pedido
 ***
